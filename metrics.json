@@ -1,0 +1,72 @@
+{
+  "best_epoch": 22,
+  "train_size": 960,
+  "validation_size": 240,
+  "test_size": 240,
+  "accuracy": 0.575,
+  "macro_f1": 0.5452466950411954,
+  "majority_baseline_accuracy": 0.13333333333333333,
+  "classification_report": {
+    "neutral": {
+      "precision": 0.75,
+      "recall": 0.1875,
+      "f1-score": 0.3,
+      "support": 16.0
+    },
+    "calm": {
+      "precision": 0.7692307692307693,
+      "recall": 0.625,
+      "f1-score": 0.6896551724137931,
+      "support": 32.0
+    },
+    "happy": {
+      "precision": 0.4827586206896552,
+      "recall": 0.4375,
+      "f1-score": 0.45901639344262296,
+      "support": 32.0
+    },
+    "sad": {
+      "precision": 0.4375,
+      "recall": 0.4375,
+      "f1-score": 0.4375,
+      "support": 32.0
+    },
+    "angry": {
+      "precision": 0.4888888888888889,
+      "recall": 0.6875,
+      "f1-score": 0.5714285714285714,
+      "support": 32.0
+    },
+    "fearful": {
+      "precision": 0.5,
+      "recall": 0.40625,
+      "f1-score": 0.4482758620689655,
+      "support": 32.0
+    },
+    "disgust": {
+      "precision": 0.62,
+      "recall": 0.96875,
+      "f1-score": 0.7560975609756098,
+      "support": 32.0
+    },
+    "surprised": {
+      "precision": 0.75,
+      "recall": 0.65625,
+      "f1-score": 0.7,
+      "support": 32.0
+    },
+    "accuracy": 0.575,
+    "macro avg": {
+      "precision": 0.5997972848511641,
+      "recall": 0.55078125,
+      "f1-score": 0.5452466950411954,
+      "support": 240.0
+    },
+    "weighted avg": {
+      "precision": 0.5897837705079084,
+      "recall": 0.575,
+      "f1-score": 0.5615964747106084,
+      "support": 240.0
+    }
+  }
+}
